@@ -1,0 +1,167 @@
+.postListContainer {
+  padding: 0;
+}
+
+.resultsHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.resultsCount {
+  font-weight: 600;
+  color: #333333;
+  font-size: 1rem;
+}
+
+.postsGrid {
+  margin: 0;
+  min-height: 500px;
+}
+
+.postColumn {
+  margin-bottom: 1.5rem;
+  padding: 0.75rem;
+  display: flex;
+}
+
+/* Force 3 columns on large screens */
+@media (min-width: 992px) {
+  .postColumn {
+    flex: 0 0 33.333333%;
+    max-width: 33.333333%;
+  }
+}
+
+.postColumn > * {
+  flex: 1;
+}
+
+.emptyState {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+  padding: 2rem;
+}
+
+.emptyContent {
+  text-align: center;
+  max-width: 400px;
+}
+
+.emptyIcon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  opacity: 0.6;
+}
+
+.emptyTitle {
+  color: #6c757d;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.emptyText {
+  color: #8d949e;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.paginationWrapper {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e9ecef;
+  display: flex;
+  justify-content: center;
+}
+
+/* Responsive Design */
+@media (min-width: 1200px) {
+  .postColumn {
+    flex: 0 0 33.333333%;
+    max-width: 33.333333%;
+  }
+}
+
+@media (max-width: 992px) {
+  .resultsHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  
+  .postColumn {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+}
+
+@media (max-width: 768px) {
+  .postColumn {
+    padding: 0.5rem;
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .resultsHeader {
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+  }
+
+  .resultsCount {
+    font-size: 1rem;
+  }
+
+  .emptyState {
+    min-height: 300px;
+    padding: 1.5rem;
+  }
+
+  .emptyIcon {
+    font-size: 3rem;
+  }
+
+  .emptyTitle {
+    font-size: 1.25rem;
+  }
+
+  .paginationWrapper {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .postColumn {
+    padding: 0.25rem;
+  }
+
+  .resultsHeader {
+    padding: 0.5rem;
+    border-left-width: 3px;
+  }
+
+  .emptyState {
+    min-height: 250px;
+    padding: 1rem;
+  }
+
+  .emptyIcon {
+    font-size: 2.5rem;
+  }
+
+  .emptyTitle {
+    font-size: 1.1rem;
+  }
+
+  .emptyText {
+    font-size: 0.9rem;
+  }
+}

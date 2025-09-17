@@ -1,0 +1,134 @@
+.searchContainer {
+  background: #ffffff;
+  border: 1px solid #e9ecef;
+  border-radius: 6px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.searchForm {
+  margin: 0;
+}
+
+.searchWrapper {
+  display: flex;
+  justify-content: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.inputGroup {
+  display: flex;
+  gap: 0;
+}
+
+.searchInput {
+  flex: 1;
+  border: 1px solid #dee2e6;
+  border-radius: 6px 0 0 6px;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.9rem;
+  border-right: none;
+}
+
+.searchInput:focus {
+  border-color: #0066cc;
+  box-shadow: none;
+  outline: none;
+}
+
+.searchBtn {
+  border-radius: 0;
+  padding: 0.5rem 1rem;
+  font-weight: 500;
+  border: 1px solid #0066cc;
+  background: #0066cc;
+  color: white;
+  border-left: none;
+  border-right: none;
+}
+
+.searchBtn:hover {
+  background: #0052a3;
+  border-color: #0052a3;
+}
+
+.clearBtn {
+  border-radius: 0 6px 6px 0;
+  padding: 0.5rem 0.75rem;
+  font-weight: 500;
+  border: 1px solid #6c757d;
+  background: transparent;
+  color: #6c757d;
+  border-left: none;
+}
+
+.clearBtn:hover {
+  background: #6c757d;
+  color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .searchContainer {
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+  }
+
+  .searchWrapper {
+    max-width: 100%;
+  }
+
+  .inputGroup {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .searchInput {
+    border-radius: 6px;
+    border: 1px solid #dee2e6;
+  }
+
+  .searchBtn {
+    border-radius: 6px;
+    border: 1px solid #0066cc;
+  }
+
+  .clearBtn {
+    border-radius: 6px;
+    border: 1px solid #6c757d;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .searchContainer {
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+  }
+
+  .searchWrapper {
+    max-width: 100%;
+  }
+
+  .inputGroup {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .searchInput {
+    border-radius: 6px;
+    border: 1px solid #dee2e6;
+  }
+
+  .searchBtn {
+    border-radius: 6px;
+    border: 1px solid #0066cc;
+  }
+
+  .clearBtn {
+    border-radius: 6px;
+    border: 1px solid #6c757d;
+  }
+}

@@ -1,0 +1,57 @@
+.errorAlert {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin: 1rem 0;
+  border-left: 4px solid;
+}
+
+.alertContent {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.alertIcon {
+  font-size: 1.25rem;
+  flex-shrink: 0;
+  margin-top: 0.125rem;
+}
+
+.alertMessage {
+  flex: 1;
+  line-height: 1.5;
+}
+
+.alertActions {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.retryButton {
+  border-radius: 6px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.retryButton:hover {
+  transform: translateY(-1px);
+}
+
+/* Responsive Design */
+@media (max-width: 576px) {
+  .alertContent {
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: center;
+  }
+  
+  .alertIcon {
+    align-self: center;
+  }
+  
+  .retryButton {
+    width: 100%;
+  }
+}

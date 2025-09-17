@@ -1,0 +1,295 @@
+.createPostPage {
+  min-height: 100vh;
+  background: #f8f9fa;
+  padding: 1rem 0 2rem 0;
+}
+
+.breadcrumb {
+  background: transparent;
+  padding: 0;
+  margin-bottom: 1rem;
+}
+
+.breadcrumbItem {
+  color: #0066cc;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.breadcrumbItem:hover {
+  color: #0052a3;
+}
+
+.breadcrumbActive {
+  color: #6c757d;
+  font-weight: 600;
+}
+
+.pageHeader {
+  background: white;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.pageTitle {
+  color: #333333;
+  font-weight: 600;
+  font-size: 1.75rem;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.titleIcon {
+  font-size: 1.5rem;
+  color: #0066cc;
+}
+
+.pageSubtitle {
+  color: #6c757d;
+  font-size: 1rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.headerActions {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+}
+
+.backButton {
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+  border-radius: 4px;
+  border: 1px solid #6c757d;
+  background: #6c757d;
+  color: white;
+  transition: background-color 0.2s ease;
+}
+
+.backButton:hover:not(:disabled) {
+  background: #5a6268;
+}
+
+.tipsSection {
+  background: #e9f4ff;
+  border: 1px solid #b3d9ff;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.tipsTitle {
+  color: #0066cc;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+.tip {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1rem;
+  background: white;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+  border: 1px solid #dee2e6;
+}
+
+.tipIcon {
+  font-size: 1.2rem;
+  color: #0066cc;
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tip strong {
+  color: #495057;
+  font-size: 0.9rem;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.tip p {
+  color: #6c757d;
+  font-size: 0.85rem;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.formWrapper {
+  margin-bottom: 2rem;
+}
+
+.infoSection {
+  margin-top: 2rem;
+}
+
+.infoCard {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  border: 1px solid #dee2e6;
+  margin-bottom: 1.5rem;
+  height: 100%;
+}
+
+.infoTitle {
+  color: #495057;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.infoList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.infoList li {
+  padding: 0.5rem 0;
+  color: #6c757d;
+  position: relative;
+  padding-left: 1.5rem;
+  line-height: 1.5;
+}
+
+.infoList li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  top: 0.5rem;
+  color: #28a745;
+  font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .pageTitle {
+    font-size: 2rem;
+  }
+
+  .titleIcon {
+    width: 50px;
+    height: 50px;
+    font-size: 1.5rem;
+  }
+
+  .pageSubtitle {
+    font-size: 1rem;
+  }
+
+  .headerActions {
+    justify-content: flex-start;
+    margin-top: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .createPostPage {
+    padding: 1rem 0 3rem 0;
+  }
+
+  .pageHeader {
+    padding: 2rem 1.5rem;
+    text-align: center;
+  }
+
+  .pageTitle {
+    font-size: 1.8rem;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .titleIcon {
+    align-self: center;
+  }
+
+  .tipsSection {
+    padding: 1.5rem;
+  }
+
+  .tip {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.75rem;
+  }
+
+  .tipIcon {
+    align-self: center;
+  }
+
+  .infoCard {
+    padding: 1.25rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .createPostPage {
+    padding: 0.5rem 0 2rem 0;
+  }
+
+  .pageHeader {
+    padding: 1.5rem 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .pageTitle {
+    font-size: 1.5rem;
+  }
+
+  .titleIcon {
+    width: 40px;
+    height: 40px;
+    font-size: 1.25rem;
+  }
+
+  .pageSubtitle {
+    font-size: 0.95rem;
+  }
+
+  .tipsSection {
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .tipsTitle {
+    font-size: 1.1rem;
+  }
+
+  .tip {
+    padding: 0.75rem;
+  }
+
+  .tipIcon {
+    width: 35px;
+    height: 35px;
+    font-size: 1.25rem;
+  }
+
+  .tip strong {
+    font-size: 0.95rem;
+  }
+
+  .tip p {
+    font-size: 0.85rem;
+  }
+
+  .backButton {
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+}

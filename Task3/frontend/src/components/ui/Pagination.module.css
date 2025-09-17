@@ -1,0 +1,167 @@
+.paginationContainer {
+  margin: 2rem 0;
+}
+
+.pagination {
+  margin: 0;
+  gap: 0.5rem;
+}
+
+.pageItem {
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.pageItem .page-link {
+  border: 1px solid #dee2e6;
+  color: #495057;
+  padding: 0.5rem 0.75rem;
+  font-weight: 500;
+  border-radius: 6px;
+  background: white;
+  transition: all 0.2s ease;
+}
+
+.pageItem:hover .page-link {
+  background-color: #f8f9fa;
+  border-color: #0066cc;
+  color: #0066cc;
+}
+
+.activePage .page-link {
+  background: #0066cc;
+  border-color: #0066cc;
+  color: white;
+  font-weight: 600;
+}
+
+.activePage:hover .page-link {
+  background: #0052a3;
+  border-color: #0052a3;
+  color: white;
+}
+
+.navButton {
+  border-radius: 6px;
+}
+
+.navButton .page-link {
+  border: 1px solid #dee2e6;
+  color: #6c757d;
+  padding: 0.5rem 1rem;
+  font-weight: 500;
+  border-radius: 6px;
+  background: white;
+  transition: all 0.2s ease;
+}
+
+.navButton:hover .page-link {
+  background-color: #0066cc;
+  border-color: #0066cc;
+  color: white;
+}
+
+.navButton.disabled .page-link {
+  background-color: #f8f9fa;
+  border-color: #e9ecef;
+  color: #adb5bd;
+  cursor: not-allowed;
+}
+
+.navButton.disabled:hover .page-link {
+  background-color: #f8f9fa;
+  border-color: #e9ecef;
+  color: #adb5bd;
+}
+
+.ellipsis .page-link {
+  border: none;
+  background: transparent;
+  color: #6c757d;
+  padding: 0.5rem 0.5rem;
+  cursor: default;
+}
+
+.ellipsis:hover .page-link {
+  background: transparent;
+  border: none;
+  color: #6c757d;
+}
+
+.infoCol {
+  display: flex;
+  align-items: center;
+}
+
+.paginationCol {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.infoText {
+  color: #6c757d;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin: 0;
+}
+
+.infoOnly {
+  text-align: center;
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 6px;
+  border: 1px solid #e9ecef;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .paginationContainer {
+    margin: 1.5rem 0;
+  }
+
+  .infoCol,
+  .paginationCol {
+    text-align: center;
+    margin-bottom: 0.5rem;
+  }
+
+  .paginationCol {
+    justify-content: center;
+  }
+
+  .pagination {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.25rem;
+  }
+
+  .pageItem .page-link,
+  .navButton .page-link {
+    padding: 0.4rem 0.6rem;
+    font-size: 0.9rem;
+  }
+
+  .infoText {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .pageItem .page-link {
+    padding: 0.35rem 0.5rem;
+    font-size: 0.85rem;
+  }
+
+  .navButton .page-link {
+    padding: 0.35rem 0.6rem;
+    font-size: 0.85rem;
+  }
+
+  .infoText {
+    font-size: 0.8rem;
+  }
+
+  .infoOnly {
+    padding: 0.75rem;
+  }
+}
