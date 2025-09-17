@@ -3,11 +3,6 @@
 ## Objective
 Write a function that finds the sum of the two largest integers in an array.
 
-## Solution Overview
-The solution provides two implementations to find and sum the two largest numbers in an array:
-1. **Sort-based approach**: Simple and readable
-2. **Optimized approach**: More efficient for large arrays
-
 ## Files
 - `sum_of_top_two.js` - Main implementation with both approaches and test cases
 - `test_sum_of_top_two.js` - Comprehensive unit tests (21 test cases)
